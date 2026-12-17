@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Niken – Giày Nike chính hãng</title>
+  <meta name="description" content="Niken – cửa hàng mô phỏng bán giày Nike. Dự án học tập.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Bỏ qua, đến nội dung chính</a>
+
+  <div class="promo-bar">
+    <p>Miễn phí giao hàng cho đơn từ 1.500.000₫, đổi size miễn phí trong 30 ngày</p>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <button class="icon-btn menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <a href="#/" class="logo" aria-label="Niken – trang chủ">niken</a>
+      <nav id="main-nav" class="main-nav" aria-label="Danh mục chính">
+        <a href="#/shop?cat=running">Chạy bộ</a>
+        <a href="#/shop?cat=lifestyle">Lifestyle</a>
+        <a href="#/shop?cat=basketball">Bóng rổ</a>
+        <a href="#/shop?cat=jordan">Jordan</a>
+        <a href="#/shop?sale=1" class="nav-sale">Giảm giá</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search" role="search" id="search-form">
+          <label for="search-input" class="sr-only">Tìm giày</label>
+          <input id="search-input" type="search" placeholder="Tìm giày…" autocomplete="off">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        </form>
+        <button class="icon-btn cart-btn" id="cart-open" aria-label="Mở giỏ hàng">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cart-count" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="logo logo-footer">niken</p>
+        <p class="footer-note">Giày Nike cho người chạy mỗi sáng, người chơi bóng mỗi chiều và người đi bộ cả ngày.</p>
+      </div>
+      <div>
+        <h2 class="footer-h">Mua sắm</h2>
+        <ul>
+          <li><a href="#/shop?cat=running">Giày chạy bộ</a></li>
+          <li><a href="#/shop?cat=lifestyle">Giày lifestyle</a></li>
+          <li><a href="#/shop?cat=basketball">Giày bóng rổ</a></li>
+          <li><a href="#/shop?sale=1">Đang giảm giá</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Hỗ trợ</h2>
+        <ul>
+          <li><a href="#/page/size">Bảng size</a></li>
+          <li><a href="#/page/ship">Giao hàng &amp; đổi trả</a></li>
+          <li><a href="#/page/about">Về Niken</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Cửa hàng</h2>
+        <p>12 Lê Lợi, Quận 1, TP. Hồ Chí Minh<br>Mở cửa 9:00 – 22:00 mỗi ngày<br>Hotline 1900 0000</p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© 2026 Niken. Website mô phỏng cho bài tập nhóm, không phải cửa hàng thật và không bán hàng.</p>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Giỏ hàng" aria-hidden="true" tabindex="-1">
+    <div class="drawer-head">
+      <h2>Giỏ hàng</h2>
+      <button class="icon-btn" id="cart-close" aria-label="Đóng giỏ hàng">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+    <div class="drawer-foot" id="drawer-foot"></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
